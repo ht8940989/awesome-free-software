@@ -208,6 +208,8 @@
 | Jitsi Meet | 开源视频会议，无需注册 | 开源 Apache-2.0 | https://meet.jit.si/ |
 | Firefox for Android | 支持安装扩展的手机浏览器 | 开源 MPL-2.0 | https://www.mozilla.org/firefox/browsers/mobile/ |
 
+| yoio | 巴西规则型聊天机器人，不用 AI | 开源 MIT | https://yoio.is-a.bot |
+
 ## 手机 · iOS 免费够用清单
 
 | 软件 | 一句话说明 | 授权 | 官网 |
